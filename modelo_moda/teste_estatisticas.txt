@@ -1,0 +1,42 @@
+             MODA_r3  CisFA_final  mofaplus_k30  ridge
+BLCA           0.278        0.290         0.169  0.280
+BRCA           0.366        0.356         0.243  0.360
+COAD           0.317        0.339         0.242  0.314
+HNSC           0.303        0.315         0.146  0.297
+KIRC           0.276        0.307         0.206  0.275
+LGG            0.432        0.442         0.371  0.431
+LIHC           0.428        0.450         0.317  0.427
+LUAD           0.299        0.296         0.156  0.295
+LUSC           0.282        0.291         0.171  0.277
+SARC           0.287        0.285         0.205  0.286
+STAD           0.300        0.310         0.163  0.298
+CPTAC_BRAIN    0.348        0.353         0.138  0.360
+CPTAC_COAD     0.216        0.272         0.170  0.215
+CPTAC_LUSC     0.293        0.328         0.242  0.291
+CPTAC_PAAD     0.262        0.306         0.219  0.258
+imputacao MODA - CisFA_final: -0.017, vence 3/15, p=0.0015
+imputacao MODA - mofaplus_k30: +0.102, vence 15/15, p=6.1e-05
+imputacao MODA - ridge: +0.002, vence 13/15, p=0.03
+acc_ MODA - CisFA_final: +0.013 vence 8/13 p=0.24
+acc_ MODA - mofaplus_k30: -0.004 vence 6/13 p=0.59
+cindex_ MODA - CisFA_final: +0.018 vence 15/22 p=0.021
+cindex_ MODA - mofaplus_k30: +0.042 vence 13/22 p=0.11
+modelo                           MODA_DAb_p1  DIABLO  CisFA_DA_p10
+banco rotulo                                                      
+BLCA  diagnosis_subtype                0.684   0.671         0.644
+BRCA  PAM50Call_RNAseq                 0.767   0.768         0.656
+      histological_type                0.607   0.454         0.517
+COAD  histological_type                0.666   0.700         0.594
+HNSC  neoplasm_histologic_grade        0.451   0.477         0.366
+KIRC  neoplasm_histologic_grade        0.486   0.474         0.417
+LGG   histological_type                0.579   0.563         0.525
+      neoplasm_histologic_grade        0.711   0.710         0.684
+LIHC  neoplasm_histologic_grade        0.316   0.293         0.296
+LUAD  Expression_Subtype               0.808   0.782         0.834
+LUSC  histological_type                0.654   0.537         0.483
+SARC  histological_type                0.652   0.586         0.619
+STAD  histological_type                0.305   0.245         0.279
+sup todas MODA_DA - DIABLO: +0.033 vence 10/13 p=0.068
+sup todas MODA_DA - CisFA_DA_p10: +0.059 vence 12/13 p=0.0012
+sup falta1 MODA_DA - DIABLO: +0.021 vence 8/13 p=0.17
+sup falta1 MODA_DA - CisFA_DA_p10: +0.053 vence 12/13 p=0.0024
